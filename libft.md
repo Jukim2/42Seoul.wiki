@@ -1,9 +1,16 @@
 # 프로젝트 소개
- libft는 42서울의 첫번째 과제입니다. ft라는 것은 42서울에서의 과제명이나 함수명에 붙고는하는데요 저희가 다시 재구성했다는 의미를 담은 것 같습니다. 
+libft는 42서울의 첫번째 과제입니다. ft라는 것은 42서울에서의 과제명이나 함수명에 붙고는하는데요 저희가 다시 재구성했다는 의미를 담은 것 같습니다. 
 
- 그래서 libft라는 것은 C 언어를 이용하여 프로그래밍을 할 때 자주 쓰이는 기본적인 함수들을 저희가 직접 구현해보는 프로젝트입니다.
+그래서 libft라는 것은 C 언어를 이용하여 프로그래밍을 할 때 자주 쓰이는 기본적인 함수들을 저희가 직접 구현해보는 프로젝트입니다.
 
- 그럼으로써 평상 시에 쓰던 함수들이 어떤 식으로 작동하는지, 어떤 것들을 신경써서 구현해야하는 지 이해할 수 있었습니다.
+그럼으로써 평상 시에 쓰던 함수들이 어떤 식으로 작동하는지, 어떤 것들을 신경써서 구현해야하는 지 이해할 수 있었습니다.
+
+# 프로젝트 실행
+
+1. make 실행
+2. 생성된 libft.a 확인
+
+<br>
 
 # 프로젝트 진행
 이 프로젝트 같은 경우에는 특별히 하나의 목표를 달성하기 위한 코드를 작성해가는 것이 아니라 atoi, memset, bzero, calloc 등 하나하나의 함수를 구현해보는 연습이 주가 되었습니다.
@@ -184,6 +191,13 @@ void	*ft_memcpy(void *dst, const void *src, size_t n)
 </details>
 
 <br>
+
+# 프로젝트 결과
+구현한 함수들은 다음과 같습니다.
+
+ft_atoi.c ft_bzero.c ft_calloc.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c ft_isprint.c ft_memchr.c ft_memcmp.c ft_memcpy.c ft_memmove.c ft_memset.c ft_strchr.c ft_strdup.c ft_strlcat.c ft_strlcpy.c ft_strlen.c ft_strncmp.c ft_strnstr.c ft_strrchr.c ft_tolower.c ft_toupper.c ft_substr.c ft_strjoin.c ft_strtrim.c ft_split.c ft_itoa.c ft_strmapi.c ft_striteri.c ft_putchar_fd.c ft_putstr_fd.c ft_putendl_fd.c ft_putnbr_fd.c 
+
+이러한 함수들을 전부 묶어서 libft.a 라는 라이브러리를 만들었고, 추후 과제를 진행할 때 이 라이브러리를 링킹하여 필요한 함수들을 사용하게 됩니다.
 
 # 느낀 점
 
