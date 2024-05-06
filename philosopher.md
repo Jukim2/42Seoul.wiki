@@ -1,3 +1,4 @@
+참고 : https://jukim2.github.io/dev/philosopher/
 # 프로젝트 소개
 안녕하세요 이번 프로젝트는 philosopher라는 프로젝트입니다. Dining philosopher problem이라는 문제를 한번쯤 들어본식 적이 있으실텐데요.
 그 문제를 멀티스레딩, 멀티프로세싱을 이용하여 해결해보는 문제입니다.
